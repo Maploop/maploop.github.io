@@ -109,6 +109,10 @@ body::after {
     letter-spacing: .08em;
 }
 
+.navbar-brand {
+    display: none;
+}
+
 .navbar-logo a::first-letter {
     color: var(--accent);
 }
@@ -353,19 +357,38 @@ body::after {
 @media (max-width: 63.99rem) {
     .navbar {
         top: .75rem;
-        max-width: calc(100% - 1.5rem);
+        left: .75rem;
+        width: calc(100% - 1.5rem);
+        max-width: none;
+        transform: none;
     }
 
     .navbar-container {
+        width: 100%;
+        height: 3.1rem;
+        max-width: none;
         min-height: 3.1rem;
+        justify-content: space-between;
+    }
+
+    .navbar-brand {
+        display: block;
+        padding-inline: .65rem;
+        color: var(--c-fg);
+        font-size: .76rem;
+        font-weight: 800;
+        letter-spacing: .08em;
+        line-height: 1;
+        text-decoration: none;
+        text-transform: uppercase;
     }
 
     .nav-links {
-        top: 4.75rem;
+        top: 4.35rem;
         right: -120vw;
         width: min(19rem, calc(100vw - 1.5rem));
         height: auto;
-        max-height: calc(100vh - 5.5rem);
+        max-height: calc(100dvh - 5rem);
         padding: .75rem;
         border: 1px solid rgba(255, 255, 255, .14);
         border-radius: 1.25rem;
