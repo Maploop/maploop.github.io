@@ -801,7 +801,7 @@ document.addEventListener('content:loaded', () => {
     document.querySelectorAll('[data-entrance]').forEach(stageEntrance);
 }, { once: true });
 
-const cardAccents = ['#b99aff', '#71e3f2', '#ff9c9c', '#88e4bd', '#f4c76d', '#c09cff'];
+const cardAccents = ['#6aa8ff', '#71e3f2', '#ff9c9c', '#88e4bd', '#f4c76d', '#4f8ef7'];
 
 function cardMark(title) {
     const words = String(title || '?').trim().split(/\s+/);

@@ -127,9 +127,9 @@
     font-weight: 550;
     transition: background-color .2s, border-color .2s;
 }
-.feature-link:first-child { background: var(--project-accent); border-color: var(--project-accent); color: #17131f; }
+.feature-link:first-child { background: var(--project-accent); border-color: var(--project-accent); color: #0b1526; }
 .feature-link:hover { background: #343039; border-color: var(--project-accent); }
-.feature-link:first-child:hover { background: #eee9f3; border-color: #eee9f3; }
+.feature-link:first-child:hover { background: #eef4ff; border-color: #eef4ff; }
 .feature-link:focus-visible { outline: 2px solid var(--project-accent); outline-offset: 4px; }
 .feature-link svg { flex-shrink: 0; width: 15px; height: 15px; }
 .feature-link-arrow { margin-left: .4rem; }

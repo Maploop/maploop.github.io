@@ -19,8 +19,8 @@
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(rgba(183, 156, 255, .05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(183, 156, 255, .05) 1px, transparent 1px),
+        linear-gradient(rgba(106, 168, 255, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(106, 168, 255, .05) 1px, transparent 1px),
         radial-gradient(120% 90% at 50% 0%, rgba(8, 7, 12, .55), rgba(8, 7, 12, .93));
     background-size: 30px 30px, 30px 30px, auto;
     content: "";
@@ -92,7 +92,7 @@
 }
 
 .links-identity h1 {
-    color: #f1eeff;
+    color: #eef4ff;
     font-family: var(--mono);
     font-size: 34px;
     font-weight: 700;

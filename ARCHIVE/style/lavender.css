@@ -9,9 +9,9 @@
     --c-fg-dim: #98a6bd;
     --c-rule: #303b50;
 
-    --c-signal: #b99aff;
-    --c-signal-text: #d0baff;
-    --c-on-signal: #151226;
+    --c-signal: #6aa8ff;
+    --c-signal-text: #bcd6ff;
+    --c-on-signal: #0b1526;
 
     --c-cyan: #71e3f2;
     --c-coral: #ff9c9c;
@@ -41,10 +41,10 @@
     --muted: var(--c-fg-dim);
     --faint: #6f6982;
     --accent: var(--c-signal);
-    --accent-dim: #8a70ee;
+    --accent-dim: #3f74c9;
     --accent-contrast: var(--c-on-signal);
     --signature-purple: var(--c-signal);
-    --signature-purple-gradiant: linear-gradient(135deg, #d5c1ff, #8a70ee);
+    --signature-purple-gradiant: linear-gradient(135deg, #bcd6ff, #3f74c9);
     --mono: var(--font-mono);
     --sans: var(--font-sans);
     --shell: min(96rem, calc(100% - 2.5rem));
@@ -2600,8 +2600,8 @@ h1, h2, h3, h4, h5, h6 {
    while giving each section its own visual temperature. */
 .hero.scroll-panel {
     --c-band: #0c1018;
-    --c-signal: #b99aff;
-    --c-signal-text: #d0baff;
+    --c-signal: #6aa8ff;
+    --c-signal-text: #bcd6ff;
 }
 
 #slide-0 {
@@ -2618,8 +2618,8 @@ h1, h2, h3, h4, h5, h6 {
 
 #slide-1 {
     --c-band: #211a2a;
-    --c-signal: #c09cff;
-    --c-signal-text: #d5bcff;
+    --c-signal: #6aa8ff;
+    --c-signal-text: #bcd6ff;
 }
 
 #slide-4 {

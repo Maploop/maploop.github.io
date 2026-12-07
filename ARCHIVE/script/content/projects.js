@@ -11,7 +11,7 @@ export function renderProjects(data) {
     document.getElementById('featured-projects').innerHTML = data.items.map((project, index) => `
         <article id="project-${project.id}" class="feature-showcase project-lead"
             aria-labelledby="project-${project.id}-title" data-entrance="rise"
-            style="--project-accent: ${project.accent || '#c09cff'}">
+            style="--project-accent: ${project.accent || '#6aa8ff'}">
             <header class="feature-heading">
                 <span class="feature-number" aria-hidden="true">${number(index + 1)}</span>
                 <span class="feature-category">${esc(project.label)}</span>

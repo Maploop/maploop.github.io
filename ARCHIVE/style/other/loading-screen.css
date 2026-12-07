@@ -31,7 +31,7 @@ html.is-loading {
 }
 
 .loader-hex-progress {
-    stroke: var(--accent, #b99aff);
+    stroke: var(--accent, #6aa8ff);
     stroke-width: 2;
     stroke-linejoin: round;
     stroke-linecap: round;

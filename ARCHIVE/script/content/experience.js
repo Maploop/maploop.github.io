@@ -1,6 +1,6 @@
 import { escapeHTML as esc, safeURL, number, chips, list, countLabel, text, heading } from './shared.js';
 
-const colors = ['#b99aff', '#9b76e8', '#c9a9ff', '#8059ce', '#71e3f2', '#88e4bd'];
+const colors = ['#6aa8ff', '#4f8ef7', '#8bbcff', '#3f74c9', '#71e3f2', '#88e4bd'];
 const monthIndex = month => Number(month.slice(0, 4)) * 12 + Number(month.slice(5, 7)) - 1;
 
 export function careerRange(companies, now = new Date()) {
