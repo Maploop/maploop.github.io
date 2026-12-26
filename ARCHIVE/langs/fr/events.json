@@ -1,34 +1,34 @@
 {
   "heading": {
     "number": "04",
-    "label": "Appearances",
-    "title": "Events I've Been a Part Of"
+    "label": "Apparitions",
+    "title": "Événements auxquels j'ai participé"
   },
   "labels": {
-    "summary": "Competitions",
-    "entry": "entry",
-    "entries": "entries",
-    "empty": "No events yet."
+    "summary": "Compétitions",
+    "entry": "événement",
+    "entries": "événements",
+    "empty": "Aucun événement pour le moment."
   },
   "items": [
     {
       "id": "space-2025",
-      "organization": "Sajjad University · National · 6th edition",
-      "title": "SPACE National Student Programming Competition",
-      "date": "November 2025",
+      "organization": "Université Sajjad · National · 6e édition",
+      "title": "Concours national étudiant de programmation SPACE",
+      "date": "Novembre 2025",
       "achievements": [
-        "Took part in the 6th SPACE national student programming competition at Sajjad University",
-        "Solved algorithmic questions as part of a team",
-        "Came out 7th between 43 other competing teams from all over Iran"
+        "Participation à la 6e édition du concours national étudiant de programmation SPACE à l'Université Sajjad",
+        "Résolution de problèmes algorithmiques en équipe",
+        "7e place sur 44 équipes participantes venues de tout l'Iran"
       ],
       "technologies": [
-        "Algorithms",
-        "Problem solving",
-        "Teamwork"
+        "Algorithmes",
+        "Résolution de problèmes",
+        "Travail d'équipe"
       ],
       "result": {
-        "value": "7th",
-        "label": "of 44 teams nationwide"
+        "value": "7e",
+        "label": "sur 44 équipes à l'échelle nationale"
       }
     }
   ]

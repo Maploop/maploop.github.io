@@ -156,6 +156,79 @@ body::after {
     display: none;
 }
 
+#site-content {
+    --language-switcher-width: 8rem;
+    --language-switcher-inset: 1rem;
+}
+
+.language-switcher {
+    position: fixed;
+    z-index: 50;
+    top: var(--language-switcher-inset);
+    right: var(--language-switcher-inset);
+    font-family: var(--font-mono);
+    font-size: .72rem;
+}
+
+#language-switcher-button {
+    position: relative;
+    width: var(--language-switcher-width);
+    height: calc(3.1rem + 2px);
+    padding: 0 2rem 0 1rem;
+    overflow: hidden;
+    border: 1px solid var(--c-rule);
+    border-radius: var(--radius-pill);
+    color: var(--c-fg-dim);
+    font: inherit;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+#language-switcher-button::after {
+    position: absolute;
+    top: calc(50% - .25rem);
+    right: 1rem;
+    width: .38rem;
+    height: .38rem;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    content: "";
+    transform: rotate(45deg);
+}
+
+#language-switcher-button:hover,
+#language-switcher-button:has(+ .language-options:popover-open) {
+    border-color: var(--accent);
+    color: var(--c-signal-text);
+}
+
+.language-options {
+    position: fixed;
+    inset: calc(var(--language-switcher-inset) + 3.65rem) var(--language-switcher-inset) auto auto;
+    width: min(15rem, calc(100vw - 2 * var(--language-switcher-inset)));
+    max-height: calc(100dvh - var(--language-switcher-inset) - 4.4rem);
+    padding: .45rem;
+    margin: 0;
+    border: 1px solid var(--c-rule);
+    border-radius: 1.25rem;
+    list-style: none;
+}
+
+.language-options a {
+    display: block;
+    padding: .6rem .75rem;
+    border-radius: var(--radius-md);
+    color: var(--c-fg);
+    overflow-wrap: anywhere;
+}
+
+.language-options a:is(:hover, :focus-visible, [aria-current]) {
+    background: color-mix(in srgb, var(--accent) 18%, transparent);
+    color: var(--c-signal-text);
+}
+
 .quick-nav {
     display: none !important;
 }
@@ -356,12 +429,22 @@ body::after {
 }
 
 @media (max-width: 63.99rem) {
+    #site-content {
+        --language-switcher-inset: .75rem;
+        --language-switcher-gap: .5rem;
+    }
+
     .navbar {
         top: .75rem;
         left: .75rem;
         width: calc(100% - 1.5rem);
         max-width: none;
         transform: none;
+    }
+
+    .navbar:has(+ .language-switcher:not([hidden])) {
+        --language-switcher-space: calc(var(--language-switcher-width) + var(--language-switcher-gap));
+        width: calc(100% - 2 * var(--language-switcher-inset) - var(--language-switcher-space));
     }
 
     .navbar-container {
@@ -386,7 +469,7 @@ body::after {
 
     .nav-links {
         top: 4.35rem;
-        right: -120vw;
+        right: calc(-120vw - var(--language-switcher-space, 0px));
         width: min(19rem, calc(100vw - 1.5rem));
         height: auto;
         max-height: calc(100dvh - 5rem);
@@ -400,7 +483,7 @@ body::after {
     }
 
     .navbar.menu-open .nav-links {
-        right: .75rem;
+        right: calc(.75rem - var(--language-switcher-space, 0px));
     }
 
     .nav-item,
@@ -2314,6 +2397,8 @@ body::after {
 /* Keep the work bubbles expressive, while the rest of the interface uses a
    quieter translucent blur with no liquid-glass light fields. */
 .navbar,
+#language-switcher-button,
+.language-options,
 .hero-about .about-copy,
 .hero-pill,
 #slide-1 .project-card,
@@ -2326,6 +2411,15 @@ body::after {
     box-shadow: 0 .9rem 2.5rem rgba(0, 0, 0, .2);
     backdrop-filter: blur(1.1rem);
     -webkit-backdrop-filter: blur(1.1rem);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    #language-switcher-button,
+    .language-options {
+        background: var(--c-panel);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
 }
 
 .hero-about .about-copy,

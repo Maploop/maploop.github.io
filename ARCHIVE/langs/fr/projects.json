@@ -1,44 +1,43 @@
 {
   "heading": {
     "number": "03",
-    "label": "Selected work",
-    "title": "Some Things I've Built"
+    "label": "Temple de la renommée des projets",
+    "title": "Des réalisations mémorables"
   },
   "labels": {
-    "summary": "Selected builds",
-    "entry": "entry",
-    "entries": "entries",
-    "featured": "Featured",
-    "empty": "No featured projects yet."
+    "summary": "Projets sélectionnés",
+    "entry": "projet",
+    "entries": "projets",
+    "featured": "À la une",
+    "empty": "Aucun projet mis en avant pour le moment."
   },
   "items": [
     {
       "id": "skyblock",
-      "label": "Minecraft · Multiplayer systems",
-      "title": "SkyBlock Recreation",
-      "description": "The best commercial Hypixel SkyBlock Sandbox / Recreation currently available. Contains Gemstones, 70% of Hypixels Items, Dwarven Mines, Guilds, Auction House, NPC shops, Quests, Islands, Bazaar and just about everything else!",
+      "label": "",
+      "title": "Recréation de SkyBlock",
+      "description": "Une recréation communautaire de Hypixel SkyBlock développée sous Minestom, comprenant plus de 10 microservices indépendants pour la gestion de l'API, de l'hôtel des ventes, du bazar, du suivi d'objets, etc.",
       "technologies": [
-        "Paper Software",
+        "Minestom",
         "Redis",
         "MongoDB",
-        "Java",
-        "Cloudflare"
+        "Java"
       ],
       "image": {
         "src": "/ARCHIVE/image/atlas_network.png",
-        "alt": "SkyBlock recreation"
+        "alt": "Recréation de SkyBlock"
       },
       "language": "Java",
       "repo": "Swofty-Developments/HypixelSkyBlock",
       "accent": "#c09cff",
       "links": [
         {
-          "label": "View source",
+          "label": "Voir le code source",
           "url": "https://github.com/Swofty-Developments/HypixelSkyBlock",
           "icon": "github"
         },
         {
-          "label": "Join the community",
+          "label": "Rejoindre la communauté",
           "url": "https://discord.gg/mJDvBEkqpg",
           "icon": "external"
         }
@@ -46,9 +45,9 @@
     },
     {
       "id": "eflame",
-      "label": "Graphics · Game engine",
-      "title": "EFlame Engine",
-      "description": "A simple yet scalable game engine using OpenGL which I am developping foundational framework, with the primary goal of using it to practice and experiment with various concepts in computer physics and real-time simulations.",
+      "label": "",
+      "title": "Moteur EFlame",
+      "description": "Un projet personnel créé pour apprendre à utiliser la bibliothèque PhysX. Développé avec GLFW et OpenGL 4.5.",
       "technologies": [
         "OpenGL 4.5",
         "PhysX",
@@ -57,14 +56,14 @@
       ],
       "image": {
         "src": "/ARCHIVE/image/eflame_engine.png",
-        "alt": "EFlame engine"
+        "alt": "Moteur EFlame"
       },
       "language": "C++",
       "repo": "Maploop/EFlame",
       "accent": "#d4b181",
       "links": [
         {
-          "label": "View source",
+          "label": "Voir le code source",
           "url": "https://github.com/Maploop/EFlame",
           "icon": "github"
         }

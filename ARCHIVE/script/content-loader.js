@@ -29,7 +29,34 @@ async function loadLocale(manifest, locale) {
     return validateContent(Object.fromEntries(parts));
 }
 
-function render(data, locale, config) {
+function renderLanguageSwitcher(locales, locale) {
+    const switcher = document.querySelector('.language-switcher');
+    const entries = Object.entries(locales);
+    const button = document.getElementById('language-switcher-button');
+    const options = document.getElementById('language-options');
+    if (!switcher || typeof options?.showPopover !== 'function' || entries.length < 2) return;
+
+    const currentName = locales[locale].name || locale;
+    button.textContent = currentName;
+    button.setAttribute('aria-label', `${button.getAttribute('aria-label')}: ${currentName}`);
+
+    const url = new URL(location.href);
+    options.replaceChildren(...entries.map(([code, config]) => {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        url.searchParams.set('lang', code);
+        link.href = url.href;
+        link.lang = code;
+        link.dir = config?.dir || 'auto';
+        link.textContent = config?.name || code;
+        if (code === locale) link.setAttribute('aria-current', 'true');
+        item.append(link);
+        return item;
+    }));
+    switcher.hidden = false;
+}
+
+function render(data, locale, locales) {
     Object.entries(data.page.text).forEach(([id, value]) => text(id, value));
     Object.entries(data.page.html).forEach(([id, value]) => {
         const target = document.getElementById(id);
@@ -43,7 +70,8 @@ function render(data, locale, config) {
     renderProjects(data.projects);
     renderEvents(data.events);
     document.documentElement.lang = locale;
-    document.documentElement.dir = config.dir;
+    document.documentElement.dir = locales[locale].dir;
+    renderLanguageSwitcher(locales, locale);
     document.dispatchEvent(new CustomEvent('content:loaded', { detail: { locale } }));
 }
 
@@ -65,7 +93,7 @@ async function start() {
             locale = manifest.default;
             data = await loadLocale(manifest, locale);
         }
-        render(data, locale, manifest.locales[locale]);
+        render(data, locale, manifest.locales);
         status.hidden = true;
     } catch (error) {
         console.error('content-loader:', error);
